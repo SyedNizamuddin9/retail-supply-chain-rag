@@ -4,12 +4,20 @@ from src.data_loader import load_store_summary
 from src.row_to_text import row_to_text
 from src.embedding import EmbeddingEngine
 from src.vector_store import add_to_vector_store
+from src.vector_store import reset_collection
 from src.retriever import Retriever
 from src.llm_ans_gen import LLMAnswerGenerator
+from src.structured_data_source import StructuredDataSource
+from src.text_to_sql import TextToSQLTranslator
+
+from src.hybrid_executor import HybridExecutor
+from src.final_llm_ans_gen import HybridLLMAnswerGenerator
 
 
 def main():
     print("Retail Supply Chain RAG project Started")
+    #Reset vector store for fresh embeddings
+    reset_collection()
     df = load_store_summary() #load the raw csv data
 
     # #convert raw tabular data to text
@@ -29,7 +37,7 @@ def main():
         metadatas.append({
             "store" : row["store"],
             "article": row["article"],
-            "month" : row["month"]
+            "month" : row["month"],
             })
         
 
@@ -50,39 +58,32 @@ def main():
     
     print('Vector Store Populated Successfully')
 
+    #Iniitialize Hybrid Executor
+    executor = HybridExecutor()#query router class object is inside this 
+    final_answer_generator = HybridLLMAnswerGenerator()
 
-    print("Test Retreival started")
-    retriever = Retriever(top_k = 30)
-    #parameters passed into 
-    query = "Which articles had stock issues in Store S1 in May and what is stock out quantity"
+    # Example query
+    query = "Which articles in Store1 had the highest stock-out events in May and why?"
     filters = {"store": "Store1"}
-    results = retriever.retrieve(query, filters)
 
-    print("\nRetrieved Documents:")
-    for doc, meta in zip(results["documents"][0], results["metadatas"][0]):
+    output = executor.execute(query, filters)
+    final_answer = final_answer_generator.generate_answer(question=query,output=output)
+
+
+    #checking the output
+    print("\nRoute Type:", output["route_type"])
+    print("\nRAG Result:")
+    for doc in output["rag_result"]["documents"][0]:
         print("-", doc)
-        print("  metadata:", meta)
 
-    #-----LLManswerGenerator----#
-    #instantiate a llmclass object with llama3 as mode atta
-    answer_generator = LLMAnswerGenerator(model_name="llama3")
-    #get the retrived text
-    retrieved_texts = results["documents"][0]
-    #using the generate answer , use query, retrived text as context based on prompt generate answer
-    answer = answer_generator.generate_answer(query, retrieved_texts)
+    print("\nSQL Result:", output["sql_result"])
 
-    print("\nGenerated Answer:")
-    print(answer)
-
-
-    #quickchecks
-    print("Total rows:", len(texts))
-    print("Embedding shape:", embeddings.shape)
-
+    #checkign the final hybrod anser 
+    print("\nFinal Answer:\n", final_answer)
 
     
 
 
 
 if __name__  == "__main__":
-    main()  
+    main()

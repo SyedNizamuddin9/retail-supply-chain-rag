@@ -15,3 +15,6 @@ chroma_db/
 
 # Secrets
 .env
+
+#duckdb 
+*.duck_db

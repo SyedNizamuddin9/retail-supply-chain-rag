@@ -1,0 +1,101 @@
+store,article,sales,stock_out,month,reason
+Store1,ItemJ,241,8,May,High demand during promotion
+Store1,ItemD,155,1,Apr,Minor delivery delay
+Store4,ItemB,476,6,May,Unexpected demand surge
+Store4,ItemA,121,8,Apr,Supplier capacity issues
+Store1,ItemC,442,8,Mar,Supply shortage
+Store5,ItemF,234,2,Jun,Delayed replenishment
+Store2,ItemD,381,0,Jan,Adequate stock planning
+Store2,ItemC,130,1,Feb,Short-term logistics delay
+Store2,ItemC,181,9,May,Seasonal demand spike
+Store3,ItemA,354,0,May,Stable demand
+Store1,ItemG,454,10,Mar,Sudden demand spike
+Store1,ItemF,335,1,Jun,Timely restocking
+Store1,ItemI,117,9,Feb,Supply chain disruption
+Store5,ItemD,431,0,Apr,Low demand
+Store3,ItemD,98,8,Jan,Vendor shipment delay
+Store4,ItemF,430,0,Apr,Normal operations
+Store1,ItemD,203,9,Mar,High promotional sales
+Store2,ItemE,240,8,Mar,Supply shortage
+Store4,ItemB,331,10,Jun,Unexpected demand surge
+Store5,ItemC,254,6,Jun,Forecasting error
+Store1,ItemA,438,6,Jan,Seasonal demand
+Store4,ItemH,343,6,Jun,Distribution delay
+Store4,ItemC,123,0,Feb,Sufficient inventory
+Store1,ItemC,359,8,Feb,Supply constraints
+Store2,ItemI,131,7,Mar,Late supplier delivery
+Store1,ItemC,37,10,Mar,Severe supply disruption
+Store2,ItemE,258,9,Feb,High demand
+Store4,ItemJ,255,6,May,Promotional activity
+Store1,ItemD,338,4,Feb,Partial replenishment delay
+Store1,ItemF,235,2,Mar,Minor restock delay
+Store5,ItemH,152,9,Jun,Seasonal surge
+Store4,ItemH,488,4,May,High footfall
+Store1,ItemJ,144,7,Mar,Unexpected sales spike
+Store3,ItemE,98,0,Apr,Low demand
+Store5,ItemF,290,8,Apr,Supply delay
+Store4,ItemI,310,5,Feb,Logistics bottleneck
+Store4,ItemH,232,3,Feb,Moderate demand
+Store2,ItemF,359,7,Mar,Supplier delay
+Store3,ItemE,49,10,Feb,Severe shortage
+Store3,ItemE,179,0,May,Stable supply
+Store2,ItemG,264,2,Mar,Minor delay
+Store2,ItemH,152,3,May,Demand variation
+Store2,ItemD,472,10,Apr,High seasonal demand
+Store2,ItemJ,134,10,Feb,Supply shortage
+Store2,ItemH,165,10,Jun,Peak season demand
+Store3,ItemH,67,1,May,Low sales volume
+Store4,ItemH,115,7,May,Inventory miscalculation
+Store1,ItemD,204,0,Feb,Sufficient stock
+Store4,ItemJ,499,2,Apr,High inventory availability
+Store5,ItemH,361,7,Apr,Demand surge
+Store1,ItemH,429,3,Apr,Late replenishment
+Store3,ItemG,29,8,Jun,Supplier disruption
+Store3,ItemI,71,5,Apr,Transport delay
+Store5,ItemC,352,9,Feb,Forecast error
+Store3,ItemI,36,3,Apr,Minor delay
+Store1,ItemJ,25,8,Jan,Initial stock underestimation
+Store4,ItemH,307,8,Feb,Unexpected demand
+Store3,ItemH,297,0,Jan,Low demand
+Store2,ItemA,62,1,Jan,Minor delay
+Store3,ItemE,210,9,Jan,Supply constraint
+Store1,ItemD,156,3,May,Restocking lag
+Store4,ItemF,310,10,Jan,Severe supply disruption
+Store4,ItemJ,278,7,Feb,Demand spike
+Store5,ItemD,36,2,Jan,Low sales
+Store3,ItemF,55,6,Jun,Delayed shipment
+Store5,ItemB,82,2,Jan,Slow movement
+Store1,ItemJ,496,6,Apr,Promotional demand
+Store2,ItemG,60,8,Mar,Supply delay
+Store5,ItemD,75,9,Apr,High demand
+Store1,ItemA,476,3,Feb,Adequate stock
+Store1,ItemC,45,6,Mar,Supply issues
+Store1,ItemE,432,9,Jan,Unexpected demand
+Store1,ItemJ,252,4,May,Moderate demand
+Store5,ItemE,120,4,May,Supply delay
+Store4,ItemC,183,0,Mar,Stable supply
+Store4,ItemH,29,7,May,Stock planning error
+Store1,ItemA,401,9,Apr,High demand
+Store1,ItemH,40,2,Jun,Low inventory
+Store4,ItemF,30,10,Apr,Severe shortage
+Store1,ItemC,302,7,May,Delayed replenishment
+Store4,ItemE,414,2,Mar,Minor delay
+Store1,ItemG,401,6,Jan,High seasonal demand
+Store3,ItemG,321,4,May,Demand increase
+Store3,ItemI,278,9,May,Supply disruption
+Store3,ItemH,369,0,May,Adequate stock
+Store2,ItemH,328,0,Jun,Sufficient inventory
+Store2,ItemD,279,8,Mar,Supply delay
+Store3,ItemC,53,1,Apr,Minor delay
+Store5,ItemI,18,5,May,Low inventory
+Store4,ItemD,360,9,May,High demand
+Store4,ItemH,487,5,Apr,Demand surge
+Store3,ItemG,140,6,Jan,Supply delay
+Store5,ItemC,401,3,Jan,Forecasting issue
+Store3,ItemG,395,9,Jun,Severe demand spike
+Store2,ItemD,399,2,Jun,Minor delay
+Store5,ItemD,392,7,Apr,Demand surge
+Store1,ItemE,383,6,Mar,Supply lag
+Store4,ItemB,94,8,Feb,Supplier delay
+Store3,ItemA,45,1,May,Low demand
+Store4,ItemG,26,2,May,Low sales volume
